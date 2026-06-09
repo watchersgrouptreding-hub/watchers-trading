@@ -1,0 +1,6 @@
+{
+  "name": "Quotex Signal Generator",
+  "description": "A high-return strategy signal generation tool tailored for binary options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
